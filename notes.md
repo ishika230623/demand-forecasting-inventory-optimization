@@ -93,3 +93,18 @@ Findings:
 
 Limitations / future work:
 - Forecasts are pre-computed for the 90 test days, not live.
+
+## Day 5: GitHub and FastAPI
+
+GitHub:
+- Added .gitignore (excludes .venv and the large Kaggle train.csv),
+  requirements.txt and README.md with results and how to run.
+- Uploaded with git init, add, commit, remote add origin, push.
+
+FastAPI (api.py):
+- /forecast?store=1&item=1 returns the average daily forecast,
+  reorder point, order quantity (EOQ), safety stock and the 90-day
+  forecast as JSON. Unknown store or item returns a 404 error.
+- Reads the saved CSV files, so it serves pre-computed results.
+- Runs locally only (not deployed).
+- Interactive docs at /docs.
