@@ -5,3 +5,5 @@ lightgbm
 xgboost
 scikit-learn
 streamlit
+fastapi
+uvicorn

@@ -49,6 +49,7 @@ Then run the files in this order:
     python day3.py
     python day3_simulation.py
     streamlit run app.py
+    how to run : python -m uvicorn api:app --reload
 
 - main.py: baselines
 - day2.py: features, LightGBM, XGBoost, saves the forecasts
@@ -67,6 +68,14 @@ Then run the files in this order:
 - The reorder points use the same 90 days that were simulated, so the
   simulation result is slightly optimistic.
 - The dataset has no prices or promotions.
+
+## API
+A FastAPI service returns the reorder point, order quantity, safety
+stock and 90-day forecast for any store and item:
+
+    http://127.0.0.1:8000/forecast?store=1&item=1
+
+Interactive docs: http://127.0.0.1:8000/docs
 
 ## Tech used
 Python, pandas, LightGBM, XGBoost, Streamlit
